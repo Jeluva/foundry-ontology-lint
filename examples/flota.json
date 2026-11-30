@@ -1,0 +1,18 @@
+{
+  "objectTypes": [
+    {"apiName": "Yacht", "description": "Embarcacion de la flota", "primaryKey": "yachtId", "titleKey": "name",
+     "properties": [{"apiName": "yachtId", "type": "String"}, {"apiName": "name", "type": "String"},
+                    {"apiName": "lengthMeters", "type": "Double"}, {"apiName": "builtOn", "type": "Date"}]},
+    {"apiName": "Charter", "description": "Alquiler de un yate", "primaryKey": "charterId", "titleKey": "charterId",
+     "properties": [{"apiName": "charterId", "type": "String"}, {"apiName": "startsAt", "type": "Timestamp"},
+                    {"apiName": "priceUsd", "type": "Decimal"}]},
+    {"apiName": "Customer", "description": "Cliente", "primaryKey": "customerId", "titleKey": "fullName",
+     "properties": [{"apiName": "customerId", "type": "Long"}, {"apiName": "fullName", "type": "String"}]}
+  ],
+  "linkTypes": [
+    {"from": "Yacht", "to": "Charter", "fromApiName": "charters", "toApiName": "yacht",
+     "fromCardinality": "ONE", "toCardinality": "MANY"},
+    {"from": "Customer", "to": "Charter", "fromApiName": "charters", "toApiName": "customer",
+     "fromCardinality": "ONE", "toCardinality": "MANY"}
+  ]
+}

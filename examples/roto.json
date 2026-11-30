@@ -1,0 +1,10 @@
+{
+  "objectTypes": [
+    {"apiName": "yacht", "primaryKey": "id", "titleKey": "nombre",
+     "properties": [{"apiName": "id", "type": "Float"}, {"apiName": "Nombre", "type": "Texto"}]},
+    {"apiName": "Isla", "description": "x", "primaryKey": "k", "titleKey": "k",
+     "properties": [{"apiName": "k", "type": "String"}]}
+  ],
+  "linkTypes": [{"from": "yacht", "to": "Nada", "fromApiName": "x", "toApiName": "Y",
+                 "fromCardinality": "UNO", "toCardinality": "MANY"}]
+}
